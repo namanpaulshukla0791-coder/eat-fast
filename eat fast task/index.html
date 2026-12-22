@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover delicious food and popular restaurants with Quick Bits – Fast Eat.">
+  <title>Quick Bits – Fast Eat | Restaurants Near You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Quick Bits Fast Eat home">
+        <span class="brand-mark">QB</span>
+        <span class="brand-name">quick<span>bits</span><small>FAST EAT</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="login-button" href="#login">Login <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main>
+   
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> GOOD FOOD. GOOD MOOD.</span>
+        <h1>Discover the Best<br><span>Restaurants Near You</span></h1>
+        <p>Cravings don't wait. Find your favourites, explore new flavours and get delicious food delivered right to your door.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#restaurants">Explore Restaurants <span aria-hidden="true">↗</span></a>
+          <span class="delivery-note">⚡ Fast delivery. Fresh happiness.</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Delicious burger and fries">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Juicy burger with fresh toppings">
+        <span class="floating-tag tag-top">🔥 Fresh & tasty</span>
+        <span class="floating-tag tag-bottom">★ 4.9 loved by foodies</span>
+      </div>
+      <div class="hero-scribble" aria-hidden="true">YUM!</div>
+    </section>
+
+   
+    <section class="restaurants-section" id="restaurants">
+      <div class="section-topline">
+        <div>
+          <span class="section-kicker">YOUR NEXT FAVOURITE MEAL</span>
+          <h2 class="section-heading">Popular Restaurants Near You</h2>
+          <p class="section-description">Handpicked places serving up something delicious.</p>
+        </div>
+        <a class="view-all" href="#restaurants">View all <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="filter-row" id="offers">
+        <span class="filter-chip selected">All restaurants</span>
+        <span class="filter-chip">🍕 Pizza</span>
+        <span class="filter-chip">🍔 Burgers</span>
+        <span class="filter-chip">🥗 Healthy</span>
+        <span class="filter-chip">🍜 Asian</span>
+      </div>
+
+      <div class="restaurant-grid">
+        <!-- Card 1-->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85" alt="Gourmet burger and fries">
+            <span class="offer-badge">30% OFF</span>
+            <span class="featured-label">★ FEATURED</span>
+            <button class="heart-button" type="button" aria-label="Save Burger Boulevard">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Burger Boulevard</h3><span class="rating">★ 4.8</span></div>
+            <p class="food-category">Burgers · American · Fast Food</p>
+            <div class="card-meta"><span>◷ 20–30 min</span><span>Min. ₹99</span></div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza">
+            <span class="offer-badge">FREE DELIVERY</span>
+            <button class="heart-button" type="button" aria-label="Save The Pizza Lab">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>The Pizza Lab</h3><span class="rating">★ 4.6</span></div>
+            <p class="food-category">Italian · Pizza · Pasta</p>
+            <div class="card-meta"><span>◷ 25–35 min</span><span>Min. ₹149</span></div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Asian noodles in a bowl">
+            <span class="offer-badge">20% OFF</span>
+            <button class="heart-button" type="button" aria-label="Save Wok This Way">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Wok This Way</h3><span class="rating">★ 4.7</span></div>
+            <p class="food-category">Chinese · Asian · Noodles</p>
+            <div class="card-meta"><span>◷ 20–30 min</span><span>Min. ₹129</span></div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85" alt="Indian thali with a variety of dishes">
+            <span class="offer-badge">15% OFF</span>
+            <button class="heart-button" type="button" aria-label="Save Spice Route">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Spice Route</h3><span class="rating">★ 4.9</span></div>
+            <p class="food-category">North Indian · Thali · Curry</p>
+            <div class="card-meta"><span>◷ 30–40 min</span><span>Min. ₹119</span></div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Fresh and colourful salad bowl">
+            <span class="offer-badge">HEALTHY DEAL</span>
+            <button class="heart-button" type="button" aria-label="Save Green Bowl">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Green Bowl</h3><span class="rating">★ 4.5</span></div>
+            <p class="food-category">Healthy · Salads · Vegan</p>
+            <div class="card-meta"><span>◷ 15–25 min</span><span>Min. ₹159</span></div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="restaurant-card">
+          <div class="restaurant-image">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Freshly baked croissants and pastries">
+            <span class="offer-badge">BUY 1 GET 1</span>
+            <button class="heart-button" type="button" aria-label="Save Sweet Crumbs">♡</button>
+          </div>
+          <div class="card-content">
+            <div class="card-title-row"><h3>Sweet Crumbs</h3><span class="rating">★ 4.7</span></div>
+            <p class="food-category">Bakery · Desserts · Café</p>
+            <div class="card-meta"><span>◷ 15–20 min</span><span>Min. ₹79</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Simple call-to-action footer -->
+    <section class="bottom-cta" id="contact">
+      <div><span class="section-kicker">A LITTLE HUNGRY?</span><h2>Good food is just a few clicks away.</h2></div>
+      <a class="primary-button" href="#restaurants">Find your food <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="login">
+    <a class="footer-brand" href="#home">Quick Bits <span>– Fast Eat</span></a>
+    <p>Made for food lovers. © 2026 Quick Bits.</p>
+  </footer>
+
+</body>
+</html>
